@@ -1,34 +1,35 @@
-# Hi, I'm Recep Yiğit Yıldız 👋
+<h1 align="center">Recep Yiğit Yıldız</h1>
 
-🎓 Computer Engineering Student
+<p align="center">
+  <strong>Full-Stack Developer · Warehouse Systems · ERP &amp; Logistics</strong>
+</p>
 
-💼 Backend Developer working with Java and Spring Boot
+<p align="center">
+  <a href="https://www.linkedin.com/in/ryigityldz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://ryigityldz.online/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat-square" alt="Portfolio"></a>
+</p>
 
-## About Me
+At **Lemon Bilişim**, I’m responsible for the development and maintenance of **Commaleon’s warehouse management system** in production. My work spans backend architecture, ERP and carrier integrations, and the applications warehouse and operations teams use.
 
-I'm currently focused on backend development and enterprise software systems.
+I’m a Computer Engineering student and co-founder of [e-Kanun](https://www.e-kanun.com/), a legal information platform.
 
-My daily work involves developing and maintaining large-scale business applications
+## Technology Stack
 
-I'm particularly interested in:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,kafka,postgres,py,ts,react,nextjs,docker,githubactions&amp;theme=dark&amp;perline=10">
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,py,ts,react,nextjs,docker,githubactions&amp;theme=light&amp;perline=10" alt="Java, Spring Boot, Apache Kafka, PostgreSQL, Python, TypeScript, React, Next.js, Docker, and GitHub Actions">
+</picture>
 
-* Microservice Architecture
-* Distributed Systems
-* Software Design
-* Backend Engineering
-* Databases and System Integration
+Microservices · Event-driven architecture · Frappe/ERPNext · CI/CD
 
-## Tech Stack
+## GitHub Activity
 
-* Java
-* Spring Boot
-* PostgreSQL
-* Docker
-* Git
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ryigityldz&amp;theme=github-dark&amp;hide_border=true&amp;hide_title=true&amp;area=true">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ryigityldz&amp;theme=github-light&amp;hide_border=true&amp;hide_title=true&amp;area=true" alt="Recep Yiğit Yıldız’s GitHub contribution activity over the last 31 days">
+</picture>
 
-## Currently Learning
+## Technical Writing
 
-* Microservice Patterns
-* Distributed System Design
-* Event-Driven Architecture
-* Software Architecture
+- [Payment Reliability Lab](https://github.com/ryigityldz/payment-reliability-lab) — An architecture study on idempotency, retries, and payment reconciliation.
+- [How Should Archiving and Deletion Work in ERP Microservices?](https://ryigityldz.online/blog/erp-microservices-archiving-and-deletion/)
