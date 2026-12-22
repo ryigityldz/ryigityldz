@@ -15,21 +15,38 @@ I’m a Computer Engineering student and co-founder of [e-Kanun](https://www.e-k
 
 ## Technology Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,kafka,postgres,py,ts,react,nextjs,docker,githubactions&amp;theme=dark&amp;perline=10">
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,py,ts,react,nextjs,docker,githubactions&amp;theme=light&amp;perline=10" alt="Java, Spring Boot, Apache Kafka, PostgreSQL, Python, TypeScript, React, Next.js, Docker, and GitHub Actions">
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" alt="Java" title="Java" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" alt="Spring Boot" title="Spring Boot" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=kafka&amp;theme=dark" alt="Apache Kafka" title="Apache Kafka" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" alt="PostgreSQL" title="PostgreSQL" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" alt="Python" title="Python" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript" title="TypeScript" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" title="React" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" title="Next.js" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker" title="Docker" width="44" height="44">
+  <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" alt="GitHub Actions" title="GitHub Actions" width="44" height="44">
+</p>
 
 Microservices · Event-driven architecture · Frappe/ERPNext · CI/CD
 
-## GitHub Activity
+## Featured Work
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ryigityldz&amp;theme=github-dark&amp;hide_border=true&amp;hide_title=true&amp;area=true">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ryigityldz&amp;theme=github-light&amp;hide_border=true&amp;hide_title=true&amp;area=true" alt="Recep Yiğit Yıldız’s GitHub contribution activity over the last 31 days">
-</picture>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/PRODUCT-1d4ed8?style=flat-square" alt="Product"><br>
+      <strong><a href="https://www.e-kanun.com/">e-Kanun ↗</a></strong><br>
+      A legal information platform for Turkish legislation and case law.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/ARCHITECTURE%20STUDY-6d28d9?style=flat-square" alt="Architecture study"><br>
+      <strong><a href="https://github.com/ryigityldz/payment-reliability-lab">Payment Reliability Lab ↗</a></strong><br>
+      A design study on idempotency, retries, and payment reconciliation.
+    </td>
+  </tr>
+</table>
 
 ## Technical Writing
 
-- [Payment Reliability Lab](https://github.com/ryigityldz/payment-reliability-lab) — An architecture study on idempotency, retries, and payment reconciliation.
-- [How Should Archiving and Deletion Work in ERP Microservices?](https://ryigityldz.online/blog/erp-microservices-archiving-and-deletion/)
+[How Should Archiving and Deletion Work in ERP Microservices?](https://ryigityldz.online/blog/erp-microservices-archiving-and-deletion/)
