@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ryigityldz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
   <a href="https://ryigityldz.online/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat-square" alt="Portfolio"></a>
+  <img src="https://komarev.com/ghpvc/?username=ryigityldz&amp;label=Profile%20Views&amp;color=1d4ed8&amp;style=flat-square" alt="Profile views">
 </p>
 
 At **Lemon Bilişim**, I’m responsible for the development and maintenance of **Commaleon’s warehouse management system** in production. My work spans backend architecture, ERP and carrier integrations, and the applications warehouse and operations teams use.
