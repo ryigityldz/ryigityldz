@@ -37,7 +37,7 @@ Microservices · Event-driven architecture · Frappe/ERPNext · CI/CD
   <tr>
     <td width="50%" valign="top">
       <img src="https://img.shields.io/badge/PRODUCT-1d4ed8?style=flat-square" alt="Product"><br>
-      <strong><a href="https://www.e-kanun.com/">e-Kanun ↗</a></strong><br>
+      <strong><a href="https://www.e-kanun.com/"><img src="https://www.e-kanun.com/e-kanun-logo.png" width="28" height="28" alt="">&nbsp;e-Kanun ↗</a></strong><br>
       A legal information platform for Turkish legislation and case law.
     </td>
     <td width="50%" valign="top">
